@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- 기본 뷰 -->
+  <main id="main-view">
+
+    <section id="intro">
+      <h1>PROJECTS</h1>
+      <p>
+        This page showcases a collection of projects I have worked on so far.<br>
+        Each project reflects my learning process and practical experience gained throughout my studies.<br>
+        I have focused on applying both technical skills and problem-solving approaches in these works.<br>
+        Through these projects, I continue to improve my ability to build structured and meaningful solutions.
+      </p>
+    </section>
+
+    <section id="card-track-wrapper">
+      <div id="card-track">
+        <div class="card" onclick="showDetail(0)">Project 1</div>
+        <div class="card" onclick="showDetail(1)">Project 2</div>
+        <div class="card" onclick="showDetail(2)">Project 3</div>
+        <div class="card" onclick="showDetail(3)">Project 4</div>
+        <div class="card" onclick="showDetail(4)">Project 5</div>
+        <!-- 무한루프용 복사본 -->
+        <div class="card" onclick="showDetail(0)">Project 1</div>
+        <div class="card" onclick="showDetail(1)">Project 2</div>
+        <div class="card" onclick="showDetail(2)">Project 3</div>
+        <div class="card" onclick="showDetail(3)">Project 4</div>
+        <div class="card" onclick="showDetail(4)">Project 5</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 상세 뷰 -->
+  <main id="detail-view">
+    <button onclick="hideDetail()">← Back</button>
+    <h1 id="detail-title"></h1>
+    <p id="detail-desc"></p>
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
